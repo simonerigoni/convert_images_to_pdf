@@ -36,5 +36,8 @@ exclude = [".venv"]
 venvPath = "."
 venv = ".venv"
 
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
 [tool.coverage.run]
 source = ["convert_images_to_pdf"]
