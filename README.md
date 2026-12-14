@@ -10,8 +10,8 @@ Many times you have to create a PDF staring from a list of images. The idea is t
 
 This project uses Python 3.15 and the most important packages are:
 
-* [pyinstaller](https://www.pyinstaller.org/)
-* [PIL](https://pillow.readthedocs.io/en/stable/index.html)
+- [pyinstaller](https://www.pyinstaller.org/)
+- [PIL](https://pillow.readthedocs.io/en/stable/index.html)
 
 ## Data
 
