@@ -104,7 +104,7 @@ Windows / PowerShell specific notes:
 When modifying this file:
 
 - Keep entries concise and actionable.
-- Update the "Build & Test" and "Quality" sections whenever tooling or CI commands change.
+- Update the "Workflow" section whenever tooling or CI commands change.
 - This file is the single source of truth for AI assistants working on the project.
 
 ## Rules that protect users
