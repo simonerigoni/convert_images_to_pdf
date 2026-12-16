@@ -34,10 +34,10 @@ pre-commit run --all-files -v
 uv run ruff check --fix .
 uv run ruff format .
 uv run pyright .
-uv run pytest -v --durations=0 --cov --cov-report=markdown:COVERAGE.md
+uv run pytest -v --durations=0 --cov --cov-report=markdown:tests/COVERAGE.md
 ```
 
-- Pre-commit also enforces `uv lock --check` and runs the full pytest + coverage step (writes `COVERAGE.md`).
+- Pre-commit also enforces `uv lock --check` and runs the full pytest + coverage step (writes `tests/COVERAGE.md`).
 - All pre-commit hooks are `repo: local` hooks that run through `uv run`, so they use the same tool versions as `uv.lock` and CI, on Windows and Linux alike.
 
 `.github/workflows/ci.yml` calls the shared reusable workflow `simonerigoni/github/.github/workflows/python-uv-ci.yml` on pushes to `main`, pull requests and manual runs. One job on Ubuntu runs:
@@ -76,7 +76,7 @@ Quick reference commands:
 | Lint + fix              | `uv run ruff check --fix .`                               |
 | Format                  | `uv run ruff format .`                                    |
 | Type check              | `uv run pyright .`                                        |
-| Tests + coverage        | `uv run pytest -v --cov --cov-report=markdown:COVERAGE.md`|
+| Tests + coverage        | `uv run pytest -v --cov --cov-report=markdown:tests/COVERAGE.md`|
 | Build exe               | `deploy.cmd`                                              |
 | Clean environment       | delete the `.venv` folder                                 |
 
@@ -92,7 +92,7 @@ Quick reference commands:
 - When adding CLI features, introduce `argparse` (or a small dependency like `typer` only if justified). Update the usage example in README and docstrings.
 - Add or update tests in `tests/` for any new behavior. The current test suite is minimal (dummy only) — expand it when modifying core logic.
 - Type hints are welcome where they improve clarity or help pyright; the project is not fully typed yet.
-- Update `COVERAGE.md` expectations only via the configured pytest-cov command.
+- Update `tests/COVERAGE.md` expectations only via the configured pytest-cov command.
 
 Windows / PowerShell specific notes:
 
