@@ -90,7 +90,7 @@ Quick reference commands:
 - Keep the main `convert_images_to_pdf.py` simple and stdlib + Pillow only.
 - Use clear, actionable error messages. Improve the current broad `except Exception` when touching error paths.
 - When adding CLI features, introduce `argparse` (or a small dependency like `typer` only if justified). Update the usage example in README and docstrings.
-- Add or update tests in `tests/` for any new behavior. The current test suite is minimal (dummy only) — expand it when modifying core logic.
+- Add or update tests in `tests/` for any new behavior. The current test suite covers the command line in `tests/test_cli.py` and the conversion in `tests/test_convert.py` — expand it when modifying core logic.
 - Type hints are welcome where they improve clarity or help pyright; the project is not fully typed yet.
 - Update `tests/COVERAGE.md` expectations only via the configured pytest-cov command.
 
